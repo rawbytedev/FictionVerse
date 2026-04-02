@@ -1,3 +1,4 @@
+"""This module defines the Race data model, which represents a character race in the game. It includes attributes such as base stats, growth rates, and special traits that affect character creation and progression."""
 from enum import Enum
 from typing import Dict
 from pydantic import BaseModel, Field, field_validator
@@ -9,7 +10,6 @@ class RaceType(str, Enum):
     VAMPIRE = "vampire"
     ELF = "elf"
     # add race
-
 class Race(BaseModel):
     name: RaceType
     base_stats: Stats  # Stats at level 1

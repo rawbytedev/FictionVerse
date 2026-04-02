@@ -1,6 +1,9 @@
+"""This module defines the RaceRegistry, which is a centralized mapping of RaceType"""
+from enum import Enum
 from typing import Dict
 from .race import Race, RaceType
 from .stats import Stats
+
 
 # Race registry: maps RaceType to Race instances with base stats
 RACE_REGISTRY: Dict[RaceType, Race] = {

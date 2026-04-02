@@ -1,3 +1,4 @@
+"""This module defines the Stats data model, which encapsulates the core attributes and derived combat stats for characters in the game. It includes validation to ensure that current HP and mana do not exceed their respective maximums, and provides a structured way to represent character stats that can be influenced by race, level, gear, and buffs."""
 from pydantic import BaseModel, Field, field_validator
 
 class Stats(BaseModel):

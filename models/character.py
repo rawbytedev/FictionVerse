@@ -1,6 +1,6 @@
+"""This module defines the Character data model, which represents a player character in the game. It includes attributes such as name"""
 from pydantic import BaseModel, field_validator, Field, model_validator
 from typing import List, Optional, Dict, Union
-
 from models.race import Race, RaceType
 from models.race_registry import get_race_by_type
 from models.skills import Skill

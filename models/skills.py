@@ -1,7 +1,7 @@
+"""This module defines the Skill data model, which represents a skill or ability that characters can use in the game. It includes attributes such as name, description, level requirements, and effect definitions that determine how the skill interacts with character stats and combat mechanics."""
 from enum import Enum
-
-from pydantic import BaseModel, Field
-from typing import Optional, Callable, Any
+from pydantic import BaseModel
+from typing import Optional
 
 class SkillEffectType(str, Enum):
     DAMAGE = "damage"
